@@ -11,7 +11,7 @@
 ![MCP](https://img.shields.io/badge/MCP-server-green)
 ![No dependencies](https://img.shields.io/badge/dependencies-none-lightgrey)
 [![Release](https://img.shields.io/github/v/release/marxmit7/spacelens)](https://github.com/marxmit7/spacelens/releases/latest)
-[![License: PolyForm Noncommercial](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-red)](LICENSE.md)
+[![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE)
 
 <img src="docs/images/overview.jpg" alt="SpaceLens overview: disk ring gauge, top-level breakdown, biggest folders and quick wins" width="860">
 
@@ -312,20 +312,9 @@ It's built locally from source and signed with a local certificate, which is all
 
 ## License
 
-SpaceLens is **free for personal and other noncommercial use** under the
-[PolyForm Noncommercial License 1.0.0](LICENSE.md).
+SpaceLens is open source under the [Apache License 2.0](LICENSE).
 
-| ✅ Allowed | ❌ Not allowed without a commercial license |
-|---|---|
-| Using it on your own Mac, for yourself | Using it at or for a for-profit business |
-| Hobby projects, personal study, research, experimenting | Selling it, bundling it in a paid product or service |
-| Charities, schools, universities, public research and government bodies | Offering it as part of commercial support or consulting |
-| Changing the code and sharing your changes for noncommercial use (keep the license and the `Required Notice` line) | Removing the license or copyright notice |
-
-This table is a plain-language summary; the [license text](LICENSE.md) is what applies.
-
-Want to use SpaceLens commercially? Open an issue or contact [@marxmit7](https://github.com/marxmit7) to ask
-about a commercial license.
+You can use, modify and distribute it — personally or commercially — as long as you keep the copyright notice, the
+license and the [NOTICE](NOTICE) file, and mark files you changed. The license also includes an explicit patent grant.
 
 Copyright © 2026 Amit Kumar.
-

@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Licensed under the PolyForm Noncommercial License 1.0.0: free for personal and noncommercial use, commercial use needs a separate license.
+- Licensed under the Apache License 2.0 (`LICENSE`, `NOTICE`).
 
 ## [1.0.0] - 2026-12-05
 

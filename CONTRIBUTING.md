@@ -39,7 +39,5 @@ One topic per PR, a short description of what changed and how you tested it, and
 
 ## License of contributions
 
-SpaceLens is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). By submitting a pull request you
-agree that your contribution is licensed under the same terms, and that the project owner may also offer it under
-commercial licenses.
-
+SpaceLens is licensed under the [Apache License 2.0](LICENSE). Unless you say otherwise, any contribution you
+submit is licensed under the same terms (Apache 2.0, section 5).
