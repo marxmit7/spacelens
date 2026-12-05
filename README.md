@@ -11,6 +11,7 @@
 ![MCP](https://img.shields.io/badge/MCP-server-green)
 ![No dependencies](https://img.shields.io/badge/dependencies-none-lightgrey)
 [![Release](https://img.shields.io/github/v/release/marxmit7/spacelens)](https://github.com/marxmit7/spacelens/releases/latest)
+[![License: PolyForm Noncommercial](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-red)](LICENSE.md)
 
 <img src="docs/images/overview.jpg" alt="SpaceLens overview: disk ring gauge, top-level breakdown, biggest folders and quick wins" width="860">
 
@@ -39,6 +40,7 @@ It's a single native SwiftUI app with **no third-party dependencies**, built wit
 - [Troubleshooting](#troubleshooting)
 - [FAQ](#faq)
 - [Documentation](#documentation)
+- [License](#license)
 
 ## Features
 
@@ -307,3 +309,23 @@ It's built locally from source and signed with a local certificate, which is all
 - [docs/BUILDING.md](docs/BUILDING.md) — toolchain, signing, build gotchas
 - [CONTRIBUTING.md](CONTRIBUTING.md) — how to hack on it
 - [CHANGELOG.md](CHANGELOG.md) — release notes
+
+## License
+
+SpaceLens is **free for personal and other noncommercial use** under the
+[PolyForm Noncommercial License 1.0.0](LICENSE.md).
+
+| ✅ Allowed | ❌ Not allowed without a commercial license |
+|---|---|
+| Using it on your own Mac, for yourself | Using it at or for a for-profit business |
+| Hobby projects, personal study, research, experimenting | Selling it, bundling it in a paid product or service |
+| Charities, schools, universities, public research and government bodies | Offering it as part of commercial support or consulting |
+| Changing the code and sharing your changes for noncommercial use (keep the license and the `Required Notice` line) | Removing the license or copyright notice |
+
+This table is a plain-language summary; the [license text](LICENSE.md) is what applies.
+
+Want to use SpaceLens commercially? Open an issue or contact [@marxmit7](https://github.com/marxmit7) to ask
+about a commercial license.
+
+Copyright © 2026 Amit Kumar.
+

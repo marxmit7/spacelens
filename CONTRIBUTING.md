@@ -36,3 +36,10 @@ the pieces fit.
 ## Pull requests
 
 One topic per PR, a short description of what changed and how you tested it, and screenshots for UI changes.
+
+## License of contributions
+
+SpaceLens is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). By submitting a pull request you
+agree that your contribution is licensed under the same terms, and that the project owner may also offer it under
+commercial licenses.
+

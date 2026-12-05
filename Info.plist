@@ -25,7 +25,7 @@
     <key>NSPrincipalClass</key>
     <string>NSApplication</string>
     <key>NSHumanReadableCopyright</key>
-    <string>Local build. No warranty.</string>
+    <string>Copyright © 2026 Amit Kumar. Free for noncommercial use (PolyForm Noncommercial 1.0.0).</string>
     <key>NSDesktopFolderUsageDescription</key>
     <string>SpaceLens measures your Desktop to show what uses disk space.</string>
     <key>NSDocumentsFolderUsageDescription</key>

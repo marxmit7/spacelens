@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Licensed under the PolyForm Noncommercial License 1.0.0: free for personal and noncommercial use, commercial use needs a separate license.
+
 ## [1.0.0] - 2026-12-05
 
 First release.
