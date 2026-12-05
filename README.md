@@ -10,6 +10,9 @@
 ![SwiftUI](https://img.shields.io/badge/UI-SwiftUI-purple)
 ![MCP](https://img.shields.io/badge/MCP-server-green)
 ![No dependencies](https://img.shields.io/badge/dependencies-none-lightgrey)
+[![Release](https://img.shields.io/github/v/release/marxmit7/spacelens)](https://github.com/marxmit7/spacelens/releases/latest)
+
+<img src="docs/images/overview.jpg" alt="SpaceLens overview: disk ring gauge, top-level breakdown, biggest folders and quick wins" width="860">
 
 </div>
 
@@ -25,7 +28,8 @@ It's a single native SwiftUI app with **no third-party dependencies**, built wit
 ## Contents
 
 - [Features](#features)
-- [Quick start](#quick-start)
+- [Screenshots](#screenshots)
+- [Install](#install)
 - [Full Disk Access](#full-disk-access)
 - [Using the app](#using-the-app)
 - [MCP server: let Claude manage your disk](#mcp-server-let-claude-manage-your-disk)
@@ -49,7 +53,36 @@ It's a single native SwiftUI app with **no third-party dependencies**, built wit
 | **MCP server** | `SpaceLens --mcp` exposes 9 tools over stdio. One switch installs it into Claude Desktop and Claude Code. **On by default.** |
 | **Guard rails** | System locations and top-level folders can't be deleted. Warnings for app data, iCloud and cloud-synced folders. Admin deletes only when you explicitly ask. |
 
-## Quick start
+## Screenshots
+
+| Overview | Folders |
+|---|---|
+| <img src="docs/images/overview.jpg" alt="Overview" width="420"> | <img src="docs/images/folders.jpg" alt="Folder explorer sorted by size" width="420"> |
+| **Quick Cleanup** | **System Data** |
+| <img src="docs/images/cleanup.jpg" alt="Quick Cleanup cards with safety levels" width="420"> | <img src="docs/images/system-data.jpg" alt="System Data: APFS volumes, scan coverage, snapshots, swap" width="420"> |
+
+<p align="center">
+  <img src="docs/images/connect-to-ai.jpg" alt="Connect to AI: MCP switches for Claude Desktop and Claude Code" width="640"><br>
+  <em>Connect to AI — one switch installs the MCP server into Claude Desktop and Claude Code.</em>
+</p>
+
+## Install
+
+### Download (Apple silicon)
+
+1. Download **`SpaceLens-<version>-macOS-arm64.zip`** from the [latest release](https://github.com/marxmit7/spacelens/releases/latest) and unzip it.
+2. Move **SpaceLens.app** to `/Applications` (or `~/Applications`).
+3. The build is signed with a local certificate, not an Apple Developer ID, so macOS blocks the first launch.
+   Either run:
+   ```bash
+   xattr -dr com.apple.quarantine /Applications/SpaceLens.app
+   ```
+   or open it once, then go to **System Settings → Privacy & Security** and click **Open Anyway**.
+4. Give it [Full Disk Access](#full-disk-access).
+
+> Intel Mac, or prefer not to run a downloaded binary? Build from source below — it takes about a minute.
+
+### Build from source
 
 **Requirements:** macOS 13 Ventura or later, Xcode Command Line Tools (`xcode-select --install`). Full Xcode is not needed.
 
@@ -273,3 +306,4 @@ It's built locally from source and signed with a local certificate, which is all
 - [docs/SAFETY.md](docs/SAFETY.md) — protected paths, deletion modes, cleanup catalog
 - [docs/BUILDING.md](docs/BUILDING.md) — toolchain, signing, build gotchas
 - [CONTRIBUTING.md](CONTRIBUTING.md) — how to hack on it
+- [CHANGELOG.md](CHANGELOG.md) — release notes
