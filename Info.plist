@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>SpaceLens</string>
+    <key>CFBundleDisplayName</key>
+    <string>SpaceLens</string>
+    <key>CFBundleExecutable</key>
+    <string>SpaceLens</string>
+    <key>CFBundleIdentifier</key>
+    <string>local.diskutility.spacelens</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+    <key>NSHumanReadableCopyright</key>
+    <string>Local build. No warranty.</string>
+    <key>NSDesktopFolderUsageDescription</key>
+    <string>SpaceLens measures your Desktop to show what uses disk space.</string>
+    <key>NSDocumentsFolderUsageDescription</key>
+    <string>SpaceLens measures your Documents to show what uses disk space.</string>
+    <key>NSDownloadsFolderUsageDescription</key>
+    <string>SpaceLens measures your Downloads to show what uses disk space.</string>
+    <key>NSRemovableVolumesUsageDescription</key>
+    <string>SpaceLens measures removable volumes to show what uses disk space.</string>
+    <key>NSNetworkVolumesUsageDescription</key>
+    <string>SpaceLens measures network volumes to show what uses disk space.</string>
+    <key>NSFileProviderDomainUsageDescription</key>
+    <string>SpaceLens measures cloud-synced folders to show what uses disk space.</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>SpaceLens asks for your administrator password to delete protected items you choose.</string>
+</dict>
+</plist>
